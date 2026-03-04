@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #135bec;
+    --color-background-light: #f8fafc;
+    --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+    body {
+        background-color: var(--color-background-light);
+        color: var(--color-gray-900);
+        margin: 0;
+        padding: 0;
+        -webkit-font-smoothing: antialiased;
+        font-family: var(--font-display);
+        min-height: max(884px, 100dvh);
+    }
+
+    .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .active-icon {
+        font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+}
+
+@layer components {
+    .glass-header {
+        background: rgba(248, 250, 252, 0.8);
+        @apply backdrop-blur-md;
+    }
+
+    .bento-card {
+        @apply bg-white border border-slate-200 shadow-sm rounded-2xl p-4;
+    }
+}
